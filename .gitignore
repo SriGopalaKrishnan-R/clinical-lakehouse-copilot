@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+traces/*.json
+.system_generated/
+mock_lakehouse/cleaned_patient_cohort.csv
+mock_lakehouse/cleaned_patient_cohort.csv.dlq
+.env
+.venv/
+env/
+venv/

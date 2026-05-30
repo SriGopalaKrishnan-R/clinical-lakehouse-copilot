@@ -1,0 +1,8 @@
+patient_id,name,age,primary_condition,location
+P_301,Alice Green,54,Melanoma,Boston MA
+P_302,Bob Miller,42,Diabetes,Austin TX
+P_303,Charlie Vance,null,COVID-19,Chicago IL
+P_304,David Wright,29,Melanoma,Seattle WA
+P_305,Emily Davis,67,Cancer,Miami FL
+INVALID_ROW_FOR_TESTING_DLQ_ROUTING_AND_BEAM_FILTER
+P_306,Frank Abbott,35,Diabetes,Denver CO
